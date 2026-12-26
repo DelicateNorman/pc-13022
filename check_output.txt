@@ -1,0 +1,20 @@
+McMillan 3/5 0 0 matched through 13
+McMillan 3/5 0 1 matched through 13
+McMillan 3/5 1/3 -2/5 matched through 13
+Prescribed 3/5 nonconstant False sign symmetry and 3 altered kicks passed.
+Prescribed 3/5 nonconstant True sign symmetry and 3 altered kicks passed.
+McMillan -5/13 0 0 matched through 13
+McMillan -5/13 0 1 matched through 13
+McMillan -5/13 1/3 -2/5 matched through 13
+Prescribed -5/13 nonconstant False sign symmetry and 3 altered kicks passed.
+Prescribed -5/13 nonconstant True sign symmetry and 3 altered kicks passed.
+All comparisons in Cartesian complex and polar cosine coordinates passed exactly.
+Parameter-degree traces with center 0 checked 52
+Parameter-degree traces with center 1 checked 52
+2/13 amplitude 0.2755762574 quadratic obstruction -8.705489492e-11
+3/19 amplitude 0.3635992179 quadratic obstruction -1.469130928e-14
+4/27 amplitude 0.07969660598 quadratic obstruction -8.198532667e-39
+7/47 amplitude 0.1239864057 quadratic obstruction -4.722701561e-61
+3/20 amplitude 0.16686886 quadratic obstruction 1.679469027e-139
+9/58 amplitude 0.3061014383 quadratic obstruction 3.627653098e-137
+Four odd cycles and two even controls checked.
