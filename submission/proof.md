@@ -1,10 +1,10 @@
 ---
-title: "A Taylor coefficient criterion and a generic obstruction for inverse standard maps"
+title: "Generic non-realizability for inverse standard maps: partial result"
 author: "Xinglang Zhang and Zhiqing Cui"
 date: "Physics Commons PC-13022"
 ---
 
-# Results
+# Partial result and remaining question
 
 We consider [PC-13022](https://openrsi.foundation/openrsi-physics/commons/p/PC-013022/) in its analytic canonical formulation, motivated by Koval [1, Question 2]. Write $u=x-\pi$ and use $q(u)$ for the kick in shifted coordinates. The standard map is
 $$
@@ -12,15 +12,9 @@ $$
 $$
 The given germs are $E(u)=q_{\rm even}(u)$ with $E(0)=0$, and $b(r^2)$ with $\beta=b(0)\in(0,\pi)$ an irrational multiple of $\pi$. Use $c=\cos\beta$, $s=\sin\beta$ and the convention $dy\wedge du=r\,dr\wedge d\phi$.
 
-**Theorem 1.** The finite recursions below define nonnegative real numbers $D_n(E,b)$ using only the Taylor coefficients of the two inputs through order $n$. The pair is realizable if and only if
-$$
-                           \limsup_{n\to\infty} D_n(E,b)^{1/(2n)}<\infty.      \tag{1}
-$$
-Equivalently the pair belongs to the explicitly specified union over positive integers $K$ of the sets cut out by $D_n\le K^{2n}$ for all $n\ge2$. The odd kick is unique. The test omits **all** its coefficients from the growth bound. It also omits the entire first angular harmonic. Both are recovered analytically if (1) holds.
+This is a **partial result**. We retain the theorem numbers for comparison with the original version. Our main conclusion is an obstruction for each fixed nonconstant angle function.
 
-This is an infinite coefficient characterization, valid also for constant $b$ and with no Diophantine hypothesis. It need not decide membership from finitely many derivatives.
-
-**Theorem 2.** Fix any **nonconstant** $b$ as above.
+**Theorem 2 (main result: generic non-realizability).** Fix any **nonconstant** $b$ as above.
 
 * For every $R>0$ the realizable even parts form a meagre set in the real Banach space of $E(u)=\sum_{k\ge1}e_{2k}u^{2k}$ with $\sum |e_{2k}|R^{2k}<\infty$.
 * For all but at most countably many $\gamma\in\mathbb R$, the set of $t\in\mathbb R$ for which the input
@@ -29,9 +23,17 @@ $$
 $$
 is realizable has Lebesgue measure zero and is meagre.
 
-For a class of nonlinear McMillan angle functions we also prove the scale conclusion for every nonzero even direction with same-sign coefficients, including a pure quadratic. The second theorem concerns analytic realization, allowing both the unknown kick and the conjugacy to vary. It makes no claim about a particular Gevrey exponent or about divergence of the kick alone. The proof combines polynomial dependence, familiar from generic normal-form divergence arguments [2], with an odd-period obstruction on resonant circles of the prescribed normal form.
+For a class of nonlinear McMillan angle functions we also prove the scale conclusion for every nonzero even direction with same-sign coefficients, including a pure quadratic. Theorem 2 concerns analytic realization, allowing both the unknown kick and the conjugacy to vary. It makes no claim about a particular Gevrey exponent or about divergence of the kick alone. The proof combines polynomial dependence, familiar from generic normal-form divergence arguments [2], with an odd-period obstruction on resonant circles of the prescribed normal form.
 
-# The coefficient test
+**Theorem 1 (reduction to convergence of the normalized formal solution).** The finite recursions below define nonnegative real numbers $D_n(E,b)$ using only the Taylor coefficients of the two inputs through order $n$. The pair is realizable if and only if
+$$
+                           \limsup_{n\to\infty} D_n(E,b)^{1/(2n)}<\infty.      \tag{1}
+$$
+Equivalently the pair belongs to the explicitly specified union over positive integers $K$ of the sets cut out by $D_n\le K^{2n}$ for all $n\ge2$. In a realization the odd kick is unique. The growth condition omits **all** the odd kick coefficients and the entire first angular harmonic. Both are recovered analytically if (1) holds.
+
+Condition (1) just asks for geometric bounds on the remaining coefficients of the unique normalized formal solution. It works also for constant $b$, without a Diophantine assumption, but does not identify the input pairs for which this convergence holds. An explicit description of the realizable pairs $(E,b)$, including the general case of constant $b$, remains open. The examples below do not give such a classification.
+
+# Construction of the formal solution
 
 Put $\rho=r/\sqrt{s}$ and $\alpha=b(s\rho^2)$. Write $T(\rho,\phi)=(\rho,\phi+\alpha)$ and use the operator
 $$
@@ -72,7 +74,7 @@ $$
 
 There are no choices of trial germs or free coefficients in these instructions. The divisions in (4) are legitimate by irrationality even for $j=0$.
 
-# Why this is a characterization
+# Proof of the convergence reduction
 
 ## Two scalar identities
 

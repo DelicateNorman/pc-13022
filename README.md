@@ -1,8 +1,8 @@
-# PC-13022 · Inverse standard maps
+# PC-13022 · Inverse standard maps · partial result
 
 [Proof](submission/proof.pdf) · [Source](submission/proof.md) · [Log and independent normalizations](log.md) · [Check output](check_output.txt)
 
-Theorem 1 gives a necessary and sufficient Taylor coefficient test on the even kick and the prescribed angle. It is an infinite test. The unknown odd coefficients and the normalized first angular harmonic need no separate growth estimates. Theorem 2 gives generic nonrealizability for every fixed nonconstant angle function. The McMillan example includes a fixed quadratic perturbation direction.
+The main result (Theorem 2) is generic non-realizability for each fixed nonconstant angle function. The McMillan example includes the pure quadratic direction. Theorem 1 reduces realization to convergence of the unique normalized formal solution: the odd kick and first harmonic need no separate growth estimates. This leaves open which input pairs satisfy convergence, including the general constant-angle case.
 
 ## Checks
 
@@ -11,9 +11,10 @@ Run with assertions enabled. The reference environment used Python 3.12.3, SymPy
 ~~~sh
 python3 -I submission/check.py
 python3 -I submission/replay.py
+python3 -I submission/fourier.py
 ~~~
 
-The first command calls the independent Cartesian normalizer in forward.py and the inverse cosine solver, with exact rational coefficients. The second uses elliptic functions and harmonic-orbit iteration at 135 decimal digits. Neither is required for the proof.
+The first command calls the independent Cartesian normalizer in forward.py and the inverse cosine solver, with exact rational coefficients. The second uses elliptic functions and harmonic-orbit iteration at 135 decimal digits. The third compares a 185-digit Fourier calculation with direct differentiation at the cycle points. None is required for the proof.
 
 To regenerate the PDF use Pandoc and pdfLaTeX.
 
@@ -24,4 +25,4 @@ pdflatex -halt-on-error proof.tex
 pdflatex -halt-on-error proof.tex
 ~~~
 
-[Selected timestamped operations](trace/actions.jsonl) document the development and verification steps. This is a partial action log.
+[Selected timestamped operations](trace/actions.jsonl) document the development and verification steps. [Revision checks](trace/revision.jsonl) give additional excerpts. Both logs are partial.

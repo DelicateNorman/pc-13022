@@ -6,7 +6,11 @@ The [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-013022/) w
 
 We searched for related work on inverse Birkhoff problems, standard maps, McMillan invariants and divergent normalization. [Pérez-Marco](https://arxiv.org/abs/math/0009028) treats polynomial dependence and generic divergence in a different, direct Hamiltonian setting. The interpolation in this proof uses an elementary real-measure estimate. The base example uses the invariant of [Zolkin et al.](https://arxiv.org/abs/2410.10380v3), the analytic normal form of [Anastassiou, Theorem 3.4](https://arxiv.org/abs/2609.21417v4), and the Jacobi addition and Fourier identities identified in the proof. We make no exhaustive literature claim.
 
-## Main checks on the criterion
+## Revision: partial result (December 27, 2026)
+
+The main result is Theorem 2. Theorem 1 reduces analytic realization to convergence of the normalized formal solution. We do not know how to describe explicitly the pairs that pass that condition, including in general for constant $b$. The odd-period obstruction uses variation of the rotation angle, which a constant irrational angle cannot supply. The example at zero even kick does not settle that case. We revisited Question 2 and checked for subsequent work on inverse normalization and isochronous standard maps; the searches are not exhaustive.
+
+## Checks on the reduction
 
 The odd kick coefficient at each order cancels the resonant residual in the second difference. This alone leaves the first harmonic unspecified. The area constraint fixes its amplitude. Its phase can be fixed analytically by a centralizing rotation, even if the original conjugacy lacked reflection symmetry. The mean area condition suffices because the full Jacobian, once invariant, is radial by the nonresonance of the linear angle. Omitting the canonical normalization could allow an unintended radial change to the angle function.
 
@@ -33,3 +37,7 @@ As an independent check on the use of [4] in the proof, the quadratic part of th
 ## Cycle calculation
 
 At $c=3/5,\mu=0,\kappa=1$, [replay.py](submission/replay.py) uses elliptic integrals to find the amplitude at each chosen rotation number, then iterates the rational recurrence and its linearization. The invariant and periodic closing discrepancies are tested at every chosen sample. The contraction for $E(u)=u^2$ is compared with the derivative of the summed cubic primitive evaluated through Jacobi functions at all shifted angles. The odd periods 13, 19, 27 and 47 give nonzero values, down to magnitude about $4.7\times10^{-61}$. The even controls 20 and 58 cancel to within $10^{-118}$. The proof uses exact Fourier positivity on arbitrarily small resonant circles.
+
+## Further independent check of the odd-period obstruction
+
+For $x(z)=\operatorname{cn}(z,k)$ and $m=k^2$, differentiating $(x')^2=(1-x^2)(1-m+mx^2)$ gives $2m x^3=(2m-1)x-x''$. Thus in the angle coordinate the cubic Fourier coefficient is the coefficient of $x$ multiplied by $(2m-1+(j\pi/(2K))^2)/(2m)$. The periodic sum keeps multiples of the period; the cubic only has odd harmonics. In [fourier.py](submission/fourier.py) we independently compare the differentiated sum through frequency 500 with pointwise derivatives at 185 decimal digits, without iterating the map. The four odd derivatives agree with the previous values to their printed precision (including $-4.7227015605202\times 10^{-61}$ at period 47); the two even sums vanish spectrally. The six numerical discrepancies were below $10^{-185}$. This is a finite diagnostic with no certified truncation bound. The proof uses positivity, not a computed lower bound.
